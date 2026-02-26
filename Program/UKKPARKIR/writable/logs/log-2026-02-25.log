@@ -1,0 +1,1046 @@
+ERROR - 2026-02-25 02:57:50 --> mysqli_sql_exception: Table 'parkirukk.kelas' doesn't exist in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\Home.php(57): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#14 {main}
+CRITICAL - 2026-02-25 02:57:50 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'parkirukk.kelas' doesn't exist
+[Method: GET, Route: tampildata]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kelas`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Home.php(57): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 02:57:50 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'parkirukk.kelas' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kelas`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kelas`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kelas`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Home.php(57): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 02:57:50 --> [Caused by] mysqli_sql_exception: Table 'parkirukk.kelas' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `kelas`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kelas`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kelas`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kelas`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Home.php(57): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+ERROR - 2026-02-25 02:57:59 --> mysqli_sql_exception: Table 'parkirukk.kelas' doesn't exist in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\Home.php(57): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#14 {main}
+CRITICAL - 2026-02-25 02:57:59 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'parkirukk.kelas' doesn't exist
+[Method: GET, Route: tampildata]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kelas`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Home.php(57): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 02:57:59 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'parkirukk.kelas' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kelas`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kelas`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kelas`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Home.php(57): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 02:57:59 --> [Caused by] mysqli_sql_exception: Table 'parkirukk.kelas' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `kelas`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kelas`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kelas`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kelas`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Home.php(57): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+ERROR - 2026-02-25 02:58:45 --> mysqli_sql_exception: Table 'parkirukk.kelas' doesn't exist in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *\nFROM `...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *\nFROM `...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *\nFROM `...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *\nFROM `...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\Home.php(57): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#14 {main}
+CRITICAL - 2026-02-25 02:58:45 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'parkirukk.kelas' doesn't exist
+[Method: GET, Route: tampildata]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kelas`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Home.php(57): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 02:58:45 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'parkirukk.kelas' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kelas`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kelas`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kelas`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Home.php(57): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 02:58:45 --> [Caused by] mysqli_sql_exception: Table 'parkirukk.kelas' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT *
+FROM `kelas`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT *
+FROM `kelas`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT *
+FROM `kelas`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT *
+FROM `kelas`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Home.php(57): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:02:16 --> ErrorException: Undefined property: App\Controllers\Home::$mrombel
+[Method: GET, Route: formdata]
+in APPPATH\Controllers\Home.php on line 60.
+ 1 APPPATH\Controllers\Home.php(60): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Home::$mrombel', 'C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Controllers\\Home.php', 60)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->formdatas()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:03:36 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "area_parkir/index.php"
+[Method: GET, Route: area-parkir]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('area_parkir/index.php')
+ 2 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('area_parkir/index', [], true)
+ 3 APPPATH\Controllers\AreaParkir.php(20): view('area_parkir/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AreaParkir->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AreaParkir))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:06:23 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "area_parkir/edit.php"
+[Method: GET, Route: area-parkir/edit/1]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('area_parkir/edit.php')
+ 2 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('area_parkir/edit', [], true)
+ 3 APPPATH\Controllers\AreaParkir.php(56): view('area_parkir/edit', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AreaParkir->edit('1')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AreaParkir))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:06:36 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "kendaraan/create.php"
+[Method: GET, Route: kendaraan/create]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('kendaraan/create.php')
+ 2 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('kendaraan/create', [], true)
+ 3 APPPATH\Controllers\Kendaraan.php(26): view('kendaraan/create', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Kendaraan->create()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Kendaraan))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:13:20 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "tarif/edit.php"
+[Method: GET, Route: tarif/edit/1]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('tarif/edit.php')
+ 2 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('tarif/edit', [], true)
+ 3 APPPATH\Controllers\Tarif.php(42): view('tarif/edit', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Tarif->edit('1')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Tarif))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:13:44 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "area_parkir/edit.php"
+[Method: GET, Route: area-parkir/edit/1]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('area_parkir/edit.php')
+ 2 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('area_parkir/edit', [], true)
+ 3 APPPATH\Controllers\AreaParkir.php(43): view('area_parkir/edit', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\AreaParkir->edit('1')
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\AreaParkir))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+ERROR - 2026-02-25 03:16:47 --> mysqli_sql_exception: Unknown column 'user.email' in 'field list' in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tb_kend...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_kend...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_kend...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_kend...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Models\M_kendaraan.php(30): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\Home.php(45): App\Models\M_kendaraan->getKendaraanWithUser()
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#15 {main}
+CRITICAL - 2026-02-25 03:16:47 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'user.email' in 'field list'
+[Method: GET, Route: tampildata]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\M_kendaraan.php(30): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Home.php(45): App\Models\M_kendaraan->getKendaraanWithUser()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:16:47 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'user.email' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\M_kendaraan.php(30): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Home.php(45): App\Models\M_kendaraan->getKendaraanWithUser()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:16:47 --> [Caused by] mysqli_sql_exception: Unknown column 'user.email' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\M_kendaraan.php(30): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Home.php(45): App\Models\M_kendaraan->getKendaraanWithUser()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+ERROR - 2026-02-25 03:17:00 --> mysqli_sql_exception: Unknown column 'user.email' in 'field list' in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tb_kend...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_kend...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_kend...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_kend...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Models\M_kendaraan.php(30): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\Home.php(45): App\Models\M_kendaraan->getKendaraanWithUser()
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#15 {main}
+CRITICAL - 2026-02-25 03:17:00 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'user.email' in 'field list'
+[Method: GET, Route: tampildata]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\M_kendaraan.php(30): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Home.php(45): App\Models\M_kendaraan->getKendaraanWithUser()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:17:00 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'user.email' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\M_kendaraan.php(30): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Home.php(45): App\Models\M_kendaraan->getKendaraanWithUser()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:17:00 --> [Caused by] mysqli_sql_exception: Unknown column 'user.email' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\M_kendaraan.php(30): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Home.php(45): App\Models\M_kendaraan->getKendaraanWithUser()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+ERROR - 2026-02-25 03:19:55 --> mysqli_sql_exception: Unknown column 'user.email' in 'field list' in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tb_kend...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_kend...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_kend...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_kend...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Models\M_kendaraan.php(30): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\Home.php(45): App\Models\M_kendaraan->getKendaraanWithUser()
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#15 {main}
+CRITICAL - 2026-02-25 03:19:55 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'user.email' in 'field list'
+[Method: GET, Route: tampildata]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\M_kendaraan.php(30): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Home.php(45): App\Models\M_kendaraan->getKendaraanWithUser()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:19:55 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'user.email' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\M_kendaraan.php(30): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Home.php(45): App\Models\M_kendaraan->getKendaraanWithUser()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:19:55 --> [Caused by] mysqli_sql_exception: Unknown column 'user.email' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_kendaraan`.*, `user`.`username`, `user`.`email`
+FROM `tb_kendaraan`
+JOIN `user` ON `user`.`id_user` = `tb_kendaraan`.`id_user`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\M_kendaraan.php(30): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Home.php(45): App\Models\M_kendaraan->getKendaraanWithUser()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:21:15 --> Error: Class "App\Models\M_pengaduan" not found
+[Method: GET, Route: laporan]
+in APPPATH\Controllers\Laporan.php on line 21.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Laporan->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:22:58 --> ErrorException: Attempt to read property "username" on array
+[Method: GET, Route: edituser/51]
+in APPPATH\Views\euser.php on line 13.
+ 1 APPPATH\Views\euser.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "username" on array', 'C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Views\\euser.php', 13)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Views\\euser.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('euser', [], true)
+ 5 APPPATH\Controllers\User.php(51): view('euser', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->editview('51')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:23:13 --> ErrorException: Attempt to read property "username" on array
+[Method: GET, Route: edituser/54]
+in APPPATH\Views\euser.php on line 13.
+ 1 APPPATH\Views\euser.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "username" on array', 'C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Views\\euser.php', 13)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Views\\euser.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('euser', [], true)
+ 5 APPPATH\Controllers\User.php(51): view('euser', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->editview('54')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:24:51 --> ErrorException: Attempt to read property "id_user" on array
+[Method: GET, Route: edituser/51]
+in APPPATH\Views\euser.php on line 36.
+ 1 APPPATH\Views\euser.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Attempt to read property "id_user" on array', 'C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Views\\euser.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Views\\euser.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('euser', [], true)
+ 5 APPPATH\Controllers\User.php(51): view('euser', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->editview('51')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+ERROR - 2026-02-25 03:31:14 --> mysqli_sql_exception: Unknown column 'user.nama_lengkap' in 'field list' in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tb_tran...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_tran...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_tran...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_tran...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Models\M_transaksi.php(31): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\Transaksi.php(29): App\Models\M_transaksi->getTransaksiWithRelations()
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#15 {main}
+CRITICAL - 2026-02-25 03:31:14 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'user.nama_lengkap' in 'field list'
+[Method: GET, Route: transaksi]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\M_transaksi.php(31): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Transaksi.php(29): App\Models\M_transaksi->getTransaksiWithRelations()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:31:14 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'user.nama_lengkap' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\M_transaksi.php(31): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Transaksi.php(29): App\Models\M_transaksi->getTransaksiWithRelations()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:31:14 --> [Caused by] mysqli_sql_exception: Unknown column 'user.nama_lengkap' in 'field list'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\M_transaksi.php(31): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Transaksi.php(29): App\Models\M_transaksi->getTransaksiWithRelations()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:31:57 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "transaksi/index.php"
+[Method: GET, Route: transaksi]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('transaksi/index.php')
+ 2 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('transaksi/index', [], true)
+ 3 APPPATH\Controllers\Transaksi.php(31): view('transaksi/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:32:42 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "transaksi/masuk.php"
+[Method: GET, Route: transaksi/masuk]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('transaksi/masuk.php')
+ 2 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('transaksi/masuk', [], true)
+ 3 APPPATH\Controllers\Transaksi.php(39): view('transaksi/masuk', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->masuk()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:38:49 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "transaksi/laporan.php"
+[Method: GET, Route: transaksi/laporan]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('transaksi/laporan.php')
+ 2 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('transaksi/laporan', [], true)
+ 3 APPPATH\Controllers\Transaksi.php(136): view('transaksi/laporan', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->laporan()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:46:23 --> ErrorException: Undefined array key "plat_nomor"
+[Method: GET, Route: transaksi/laporan]
+in APPPATH\Views\laporan_transaksi.php on line 96.
+ 1 APPPATH\Views\laporan_transaksi.php(96): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "plat_nomor"', 'C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Views\\laporan_transaksi.php', 96)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Views\\laporan_transaksi.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('laporan_transaksi', [], true)
+ 5 APPPATH\Controllers\Transaksi.php(139): view('laporan_transaksi', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->laporan()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 03:48:50 --> Error: Class "App\Models\M_siswa" not found
+[Method: POST, Route: login]
+in APPPATH\Controllers\Login.php on line 78.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->aksi_login()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 04:04:42 --> TypeError: CodeIgniter\Database\BaseBuilder::get(): Argument #1 ($limit) must be of type ?int, string given, called in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php on line 925
+[Method: GET, Route: log-activity]
+in SYSTEMPATH\Database\BaseBuilder.php on line 1636.
+ 1 SYSTEMPATH\Model.php(925): CodeIgniter\Database\BaseBuilder->get('25', 0)
+ 2 APPPATH\Helpers\LogHelper.php(98): CodeIgniter\Model->__call('get', [...])
+ 3 APPPATH\Controllers\LogActivity.php(19): App\Helpers\LogHelper::getAllActivities('1', '25')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LogActivity->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LogActivity))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 04:04:45 --> TypeError: CodeIgniter\Database\BaseBuilder::get(): Argument #1 ($limit) must be of type ?int, string given, called in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php on line 925
+[Method: GET, Route: log-activity]
+in SYSTEMPATH\Database\BaseBuilder.php on line 1636.
+ 1 SYSTEMPATH\Model.php(925): CodeIgniter\Database\BaseBuilder->get('50', 0)
+ 2 APPPATH\Helpers\LogHelper.php(98): CodeIgniter\Model->__call('get', [...])
+ 3 APPPATH\Controllers\LogActivity.php(19): App\Helpers\LogHelper::getAllActivities('1', '50')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LogActivity->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LogActivity))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+ERROR - 2026-02-25 04:24:06 --> mysqli_sql_exception: Column 'level' cannot be null in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `us...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `us...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `us...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `us...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\User.php(35): CodeIgniter\Model->insert(Array)
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\User->input()
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#15 {main}
+CRITICAL - 2026-02-25 04:24:06 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'level' cannot be null
+[Method: POST, Route: inputuser]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `user` (`username`, `email`, `password`, `level`, `foto`) VALUES (:username:, :email:, :password:, :level:, :foto:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\User.php(35): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->input()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 04:24:06 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'level' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `user` (`username`, `email`, `password`, `level`, `foto`) VALUES (\'Admin\', \'Admin@gmail.com\', \'c4ca4238a0b923820dcc509a6f75849b\', NULL, NULL)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `user` (`username`, `email`, `password`, `level`, `foto`) VALUES (\'Admin\', \'Admin@gmail.com\', \'c4ca4238a0b923820dcc509a6f75849b\', NULL, NULL)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `user` (`username`, `email`, `password`, `level`, `foto`) VALUES (:username:, :email:, :password:, :level:, :foto:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\User.php(35): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->input()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 04:24:06 --> [Caused by] mysqli_sql_exception: Column 'level' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `user` (`username`, `email`, `password`, `level`, `foto`) VALUES (\'Admin\', \'Admin@gmail.com\', \'c4ca4238a0b923820dcc509a6f75849b\', NULL, NULL)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `user` (`username`, `email`, `password`, `level`, `foto`) VALUES (\'Admin\', \'Admin@gmail.com\', \'c4ca4238a0b923820dcc509a6f75849b\', NULL, NULL)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `user` (`username`, `email`, `password`, `level`, `foto`) VALUES (\'Admin\', \'Admin@gmail.com\', \'c4ca4238a0b923820dcc509a6f75849b\', NULL, NULL)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `user` (`username`, `email`, `password`, `level`, `foto`) VALUES (:username:, :email:, :password:, :level:, :foto:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\User.php(35): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->input()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 04:31:48 --> Error: Cannot call constructor
+[Method: GET, Route: settings]
+in APPPATH\Controllers\Settings.php on line 13.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Settings->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 04:39:52 --> ErrorException: Undefined variable $webdata
+[Method: GET, Route: tampildata]
+in APPPATH\Controllers\Home.php on line 50.
+ 1 APPPATH\Controllers\Home.php(50): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $webdata', 'C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Controllers\\Home.php', 50)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 04:40:04 --> ErrorException: Undefined variable $webData
+[Method: GET, Route: tampildata]
+in APPPATH\Controllers\Home.php on line 50.
+ 1 APPPATH\Controllers\Home.php(50): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $webData', 'C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Controllers\\Home.php', 50)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 04:51:00 --> ErrorException: Undefined variable $webDetail
+[Method: GET, Route: settings]
+in APPPATH\Controllers\Settings.php on line 22.
+ 1 APPPATH\Controllers\Settings.php(22): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $webDetail', 'C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Controllers\\Settings.php', 22)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Settings->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 04:51:42 --> ErrorException: Undefined variable $webData
+[Method: GET, Route: settings]
+in APPPATH\Controllers\Settings.php on line 28.
+ 1 APPPATH\Controllers\Settings.php(28): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $webData', 'C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Controllers\\Settings.php', 28)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Settings->index()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Settings))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 04:58:30 --> ParseError: syntax error, unexpected token "="
+[Method: GET, Route: /]
+in APPPATH\Views\login.php on line 134.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('login', [], true)
+ 3 APPPATH\Controllers\Login.php(24): view('login', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->login()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 04:58:39 --> ParseError: syntax error, unexpected identifier "style", expecting "," or ";"
+[Method: GET, Route: /]
+in APPPATH\Views\login.php on line 134.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('login', [], true)
+ 3 APPPATH\Controllers\Login.php(24): view('login', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->login()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 06:20:17 --> TypeError: CodeIgniter\Database\BaseBuilder::get(): Argument #1 ($limit) must be of type ?int, string given, called in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php on line 925
+[Method: GET, Route: log-activity]
+in SYSTEMPATH\Database\BaseBuilder.php on line 1636.
+ 1 SYSTEMPATH\Model.php(925): CodeIgniter\Database\BaseBuilder->get('25', 25)
+ 2 APPPATH\Helpers\LogHelper.php(98): CodeIgniter\Model->__call('get', [...])
+ 3 APPPATH\Controllers\LogActivity.php(23): App\Helpers\LogHelper::getAllActivities('2', '25')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LogActivity->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LogActivity))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-25 06:20:20 --> TypeError: CodeIgniter\Database\BaseBuilder::get(): Argument #1 ($limit) must be of type ?int, string given, called in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php on line 925
+[Method: GET, Route: log-activity]
+in SYSTEMPATH\Database\BaseBuilder.php on line 1636.
+ 1 SYSTEMPATH\Model.php(925): CodeIgniter\Database\BaseBuilder->get('25', 25)
+ 2 APPPATH\Helpers\LogHelper.php(98): CodeIgniter\Model->__call('get', [...])
+ 3 APPPATH\Controllers\LogActivity.php(23): App\Helpers\LogHelper::getAllActivities('2', '25')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LogActivity->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LogActivity))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+ERROR - 2026-02-25 07:23:59 --> mysqli_sql_exception: Table 'parkirukk.activity_logs' doesn't exist in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ac...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ac...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ac...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ac...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Models\M_activity_log.php(84): CodeIgniter\Model->insert(Array)
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Helpers\LogHelper.php(32): App\Models\M_activity_log->logActivity('51', 'User KF logged ...', 'general', NULL, NULL, NULL, NULL)
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\Login.php(109): App\Helpers\LogHelper::logActivity('51', 'User KF logged ...')
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\Login->logout()
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#14 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#17 {main}
+ERROR - 2026-02-25 07:23:59 --> Failed to log activity with new system: Table 'parkirukk.activity_logs' doesn't exist
+ERROR - 2026-02-25 07:38:51 --> mysqli_sql_exception: Table 'parkirukk.activity_logs' doesn't exist in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `ac...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `ac...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `ac...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `ac...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Models\M_activity_log.php(84): CodeIgniter\Model->insert(Array)
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Helpers\LogHelper.php(32): App\Models\M_activity_log->logActivity('51', 'User KF logged ...', 'general', NULL, NULL, NULL, NULL)
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\Login.php(90): App\Helpers\LogHelper::logActivity('51', 'User KF logged ...')
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\Login->aksi_login()
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#13 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#14 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#15 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#16 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#17 {main}
+ERROR - 2026-02-25 07:38:51 --> Failed to log activity with new system: Table 'parkirukk.activity_logs' doesn't exist
+ERROR - 2026-02-25 07:38:52 --> mysqli_sql_exception: Table 'parkirukk.activity_logs' doesn't exist in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `activit...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `activit...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `activit...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `activit...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(925): CodeIgniter\Database\BaseBuilder->get(25, 0)
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Helpers\LogHelper.php(197): CodeIgniter\Model->__call('get', Array)
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\LogActivity.php(23): App\Helpers\LogHelper::getAllActivities(1, 25)
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\LogActivity->index()
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LogActivity))
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#14 {main}
+ERROR - 2026-02-25 07:38:52 --> Failed to get all activities: Table 'parkirukk.activity_logs' doesn't exist
+CRITICAL - 2026-02-25 07:38:56 --> TypeError: CodeIgniter\Database\BaseBuilder::get(): Argument #1 ($limit) must be of type ?int, string given, called in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php on line 925
+[Method: GET, Route: log-activity]
+in SYSTEMPATH\Database\BaseBuilder.php on line 1636.
+ 1 SYSTEMPATH\Model.php(925): CodeIgniter\Database\BaseBuilder->get('25', 25)
+ 2 APPPATH\Helpers\LogHelper.php(197): CodeIgniter\Model->__call('get', [...])
+ 3 APPPATH\Controllers\LogActivity.php(23): App\Helpers\LogHelper::getAllActivities('2', '25')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LogActivity->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LogActivity))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+ERROR - 2026-02-25 07:39:36 --> mysqli_sql_exception: Table 'parkirukk.activity_logs' doesn't exist in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `activit...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `activit...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `activit...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `activit...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(925): CodeIgniter\Database\BaseBuilder->get(25, 0)
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Helpers\LogHelper.php(157): CodeIgniter\Model->__call('get', Array)
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\LogActivity.php(54): App\Helpers\LogHelper::getUserActivities('51', 1, 25)
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\LogActivity->userLogs()
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LogActivity))
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#14 {main}
+ERROR - 2026-02-25 07:39:36 --> Failed to get user activities: Table 'parkirukk.activity_logs' doesn't exist

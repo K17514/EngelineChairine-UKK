@@ -1,0 +1,230 @@
+CRITICAL - 2026-01-20 06:08:07 --> Error: Class "App\Models\M_ekskul" not found
+[Method: GET, Route: home]
+in APPPATH\Controllers\Home.php on line 31.
+ 1 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Home->__construct()
+ 2 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')
+CRITICAL - 2026-01-20 06:08:38 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\M_pengaduan::EkskulData
+[Method: GET, Route: tampildata]
+in SYSTEMPATH\Model.php on line 927.
+ 1 APPPATH\Controllers\Home.php(58): CodeIgniter\Model->__call('EkskulData', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')
+CRITICAL - 2026-01-20 06:08:51 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\M_pengaduan::EkskulData
+[Method: GET, Route: formdata]
+in SYSTEMPATH\Model.php on line 927.
+ 1 APPPATH\Controllers\Home.php(78): CodeIgniter\Model->__call('EkskulData', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->formdatas()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')
+CRITICAL - 2026-01-20 06:13:34 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\M_pengaduan::EkskulData
+[Method: GET, Route: tampildata]
+in SYSTEMPATH\Model.php on line 927.
+ 1 APPPATH\Controllers\Home.php(58): CodeIgniter\Model->__call('EkskulData', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')
+CRITICAL - 2026-01-20 06:13:40 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\M_pengaduan::EkskulData
+[Method: GET, Route: tampildata]
+in SYSTEMPATH\Model.php on line 927.
+ 1 APPPATH\Controllers\Home.php(58): CodeIgniter\Model->__call('EkskulData', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')
+CRITICAL - 2026-01-20 06:14:26 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\M_pengaduan::EkskulData
+[Method: GET, Route: tampildata]
+in SYSTEMPATH\Model.php on line 927.
+ 1 APPPATH\Controllers\Home.php(58): CodeIgniter\Model->__call('EkskulData', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')
+CRITICAL - 2026-01-20 06:14:47 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\M_pengaduan::EkskulData
+[Method: GET, Route: tampildata]
+in SYSTEMPATH\Model.php on line 927.
+ 1 APPPATH\Controllers\Home.php(58): CodeIgniter\Model->__call('EkskulData', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')
+CRITICAL - 2026-01-20 06:16:25 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\M_pengaduan::EkskulData
+[Method: GET, Route: tampildata]
+in SYSTEMPATH\Model.php on line 927.
+ 1 APPPATH\Controllers\Home.php(58): CodeIgniter\Model->__call('EkskulData', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')
+CRITICAL - 2026-01-20 06:16:26 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\M_pengaduan::EkskulData
+[Method: GET, Route: tampildata]
+in SYSTEMPATH\Model.php on line 927.
+ 1 APPPATH\Controllers\Home.php(58): CodeIgniter\Model->__call('EkskulData', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')
+CRITICAL - 2026-01-20 06:16:55 --> ErrorException: Undefined property: App\Controllers\Home::$mpengaduan
+[Method: GET, Route: tampildata]
+in APPPATH\Controllers\Home.php on line 58.
+ 1 APPPATH\Controllers\Home.php(58): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Home::$mpengaduan', 'C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\app\\Controllers\\Home.php', 58)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')
+CRITICAL - 2026-01-20 06:17:03 --> CodeIgniter\Exceptions\BadMethodCallException: Call to undefined method App\Models\M_pengaduan::PengaduanData
+[Method: GET, Route: tampildata]
+in SYSTEMPATH\Model.php on line 927.
+ 1 APPPATH\Controllers\Home.php(58): CodeIgniter\Model->__call('PengaduanData', [])
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->tampildata()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')
+CRITICAL - 2026-01-20 06:19:22 --> ErrorException: Undefined property: App\Controllers\Home::$mekskul
+[Method: GET, Route: formdata]
+in APPPATH\Controllers\Home.php on line 78.
+ 1 APPPATH\Controllers\Home.php(78): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Home::$mekskul', 'C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\app\\Controllers\\Home.php', 78)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->formdatas()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')
+CRITICAL - 2026-01-20 06:19:26 --> ErrorException: Undefined property: App\Controllers\Home::$mekskul
+[Method: GET, Route: formdata]
+in APPPATH\Controllers\Home.php on line 78.
+ 1 APPPATH\Controllers\Home.php(78): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: App\\Controllers\\Home::$mekskul', 'C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\app\\Controllers\\Home.php', 78)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Home->formdatas()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Home))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')
+CRITICAL - 2026-01-20 06:30:58 --> ArgumentCountError: in_array() expects at least 2 arguments, 1 given
+[Method: POST, Route: login]
+in APPPATH\Controllers\Login.php on line 83.
+ 1 APPPATH\Controllers\Login.php(83): in_array(true)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->aksi_login()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')
+CRITICAL - 2026-01-20 06:31:29 --> ArgumentCountError: in_array() expects at least 2 arguments, 1 given
+[Method: POST, Route: login]
+in APPPATH\Controllers\Login.php on line 83.
+ 1 APPPATH\Controllers\Login.php(83): in_array(true)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Login->aksi_login()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Login))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')
+ERROR - 2026-01-20 06:59:45 --> mysqli_sql_exception: Column 'id_pelapor' cannot be null in C:\Users\user\Music\Engeline Chairine UKK\PENGADUAN-UKK6\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\Engeline Chairine UKK\PENGADUAN-UKK6\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pe...', 0)
+#1 C:\Users\user\Music\Engeline Chairine UKK\PENGADUAN-UKK6\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pe...')
+#2 C:\Users\user\Music\Engeline Chairine UKK\PENGADUAN-UKK6\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pe...')
+#3 C:\Users\user\Music\Engeline Chairine UKK\PENGADUAN-UKK6\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pe...', Array, false)
+#4 C:\Users\user\Music\Engeline Chairine UKK\PENGADUAN-UKK6\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\user\Music\Engeline Chairine UKK\PENGADUAN-UKK6\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\user\Music\Engeline Chairine UKK\PENGADUAN-UKK6\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\user\Music\Engeline Chairine UKK\PENGADUAN-UKK6\app\Controllers\Pengaduan.php(34): CodeIgniter\Model->insert(Array)
+#8 C:\Users\user\Music\Engeline Chairine UKK\PENGADUAN-UKK6\system\CodeIgniter.php(933): App\Controllers\Pengaduan->input()
+#9 C:\Users\user\Music\Engeline Chairine UKK\PENGADUAN-UKK6\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengaduan))
+#10 C:\Users\user\Music\Engeline Chairine UKK\PENGADUAN-UKK6\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\user\Music\Engeline Chairine UKK\PENGADUAN-UKK6\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\user\Music\Engeline Chairine UKK\PENGADUAN-UKK6\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\user\Music\Engeline Chairine UKK\PENGADUAN-UKK6\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\user\Music\Engeline Chairine UKK\PENGADUAN-UKK6\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#15 {main}
+CRITICAL - 2026-01-20 06:59:45 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'id_pelapor' cannot be null
+[Method: POST, Route: pengaduan/input]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pengaduan` (`id_pelapor`, `judul`, `kronologi`, `lokasi`, `status`, `anonim`) VALUES (:id_pelapor:, :judul:, :kronologi:, :lokasi:, :status:, :anonim:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\Pengaduan.php(34): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pengaduan->input()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengaduan))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')
+CRITICAL - 2026-01-20 06:59:45 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'id_pelapor' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pengaduan` (`id_pelapor`, `judul`, `kronologi`, `lokasi`, `status`, `anonim`) VALUES (NULL, \'test\', \'test\', \'tset\', \'diajukan\', \'ya\')')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pengaduan` (`id_pelapor`, `judul`, `kronologi`, `lokasi`, `status`, `anonim`) VALUES (NULL, \'test\', \'test\', \'tset\', \'diajukan\', \'ya\')')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pengaduan` (`id_pelapor`, `judul`, `kronologi`, `lokasi`, `status`, `anonim`) VALUES (:id_pelapor:, :judul:, :kronologi:, :lokasi:, :status:, :anonim:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\Pengaduan.php(34): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pengaduan->input()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengaduan))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')
+CRITICAL - 2026-01-20 06:59:45 --> [Caused by] mysqli_sql_exception: Column 'id_pelapor' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `pengaduan` (`id_pelapor`, `judul`, `kronologi`, `lokasi`, `status`, `anonim`) VALUES (NULL, \'test\', \'test\', \'tset\', \'diajukan\', \'ya\')', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `pengaduan` (`id_pelapor`, `judul`, `kronologi`, `lokasi`, `status`, `anonim`) VALUES (NULL, \'test\', \'test\', \'tset\', \'diajukan\', \'ya\')')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `pengaduan` (`id_pelapor`, `judul`, `kronologi`, `lokasi`, `status`, `anonim`) VALUES (NULL, \'test\', \'test\', \'tset\', \'diajukan\', \'ya\')')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `pengaduan` (`id_pelapor`, `judul`, `kronologi`, `lokasi`, `status`, `anonim`) VALUES (:id_pelapor:, :judul:, :kronologi:, :lokasi:, :status:, :anonim:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\Pengaduan.php(34): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Pengaduan->input()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Pengaduan))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')

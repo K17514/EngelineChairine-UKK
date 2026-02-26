@@ -1,0 +1,991 @@
+CRITICAL - 2026-02-26 01:43:23 --> TypeError: CodeIgniter\Database\BaseBuilder::get(): Argument #1 ($limit) must be of type ?int, string given, called in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php on line 925
+[Method: GET, Route: log-activity]
+in SYSTEMPATH\Database\BaseBuilder.php on line 1636.
+ 1 SYSTEMPATH\Model.php(925): CodeIgniter\Database\BaseBuilder->get('10', 0)
+ 2 APPPATH\Helpers\LogHelper.php(98): CodeIgniter\Model->__call('get', [...])
+ 3 APPPATH\Controllers\LogActivity.php(23): App\Helpers\LogHelper::getAllActivities('1', '10')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LogActivity->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LogActivity))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 01:44:37 --> ParseError: syntax error, unexpected token "endif", expecting end of file
+[Method: GET, Route: log-activity]
+in APPPATH\Views\log_activity.php on line 146.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('log_activity', [], true)
+ 3 APPPATH\Controllers\LogActivity.php(35): view('log_activity', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LogActivity->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LogActivity))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 01:44:41 --> ParseError: syntax error, unexpected token "endif", expecting end of file
+[Method: GET, Route: log-activity]
+in APPPATH\Views\log_activity.php on line 146.
+ 1 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 2 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('log_activity', [], true)
+ 3 APPPATH\Controllers\LogActivity.php(35): view('log_activity', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LogActivity->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LogActivity))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 01:45:02 --> TypeError: CodeIgniter\Database\BaseBuilder::get(): Argument #1 ($limit) must be of type ?int, string given, called in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php on line 925
+[Method: GET, Route: log-activity]
+in SYSTEMPATH\Database\BaseBuilder.php on line 1636.
+ 1 SYSTEMPATH\Model.php(925): CodeIgniter\Database\BaseBuilder->get('10', 0)
+ 2 APPPATH\Helpers\LogHelper.php(98): CodeIgniter\Model->__call('get', [...])
+ 3 APPPATH\Controllers\LogActivity.php(23): App\Helpers\LogHelper::getAllActivities('1', '10')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LogActivity->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LogActivity))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 01:46:06 --> TypeError: CodeIgniter\Database\BaseBuilder::get(): Argument #1 ($limit) must be of type ?int, string given, called in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php on line 925
+[Method: GET, Route: log-activity]
+in SYSTEMPATH\Database\BaseBuilder.php on line 1636.
+ 1 SYSTEMPATH\Model.php(925): CodeIgniter\Database\BaseBuilder->get('10', 0)
+ 2 APPPATH\Helpers\LogHelper.php(98): CodeIgniter\Model->__call('get', [...])
+ 3 APPPATH\Controllers\LogActivity.php(23): App\Helpers\LogHelper::getAllActivities('1', '10')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LogActivity->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LogActivity))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+ERROR - 2026-02-26 01:51:26 --> mysqli_sql_exception: Column 'nama_lengkap' cannot be null in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `us...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `us...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `us...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `us...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\BaseModel.php(838): CodeIgniter\Model->doInsert(Array)
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(797): CodeIgniter\BaseModel->insert(Array, true)
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\User.php(36): CodeIgniter\Model->insert(Array)
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\User->input()
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#15 {main}
+CRITICAL - 2026-02-26 01:51:26 --> CodeIgniter\Database\Exceptions\DatabaseException: Column 'nama_lengkap' cannot be null
+[Method: POST, Route: inputuser]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `user` (`username`, `nama_lengkap`, `email`, `password`, `level`, `foto`) VALUES (:username:, :nama_lengkap:, :email:, :password:, :level:, :foto:)', [...], false)
+ 2 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 3 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 4 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 5 APPPATH\Controllers\User.php(36): CodeIgniter\Model->insert([...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->input()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 01:51:26 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Column 'nama_lengkap' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `user` (`username`, `nama_lengkap`, `email`, `password`, `level`, `foto`) VALUES (\'test\', NULL, \'test@gmail.com\', \'c4ca4238a0b923820dcc509a6f75849b\', NULL, NULL)')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `user` (`username`, `nama_lengkap`, `email`, `password`, `level`, `foto`) VALUES (\'test\', NULL, \'test@gmail.com\', \'c4ca4238a0b923820dcc509a6f75849b\', NULL, NULL)')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `user` (`username`, `nama_lengkap`, `email`, `password`, `level`, `foto`) VALUES (:username:, :nama_lengkap:, :email:, :password:, :level:, :foto:)', [...], false)
+ 4 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 5 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 6 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 7 APPPATH\Controllers\User.php(36): CodeIgniter\Model->insert([...])
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->input()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 01:51:26 --> [Caused by] mysqli_sql_exception: Column 'nama_lengkap' cannot be null
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('INSERT INTO `user` (`username`, `nama_lengkap`, `email`, `password`, `level`, `foto`) VALUES (\'test\', NULL, \'test@gmail.com\', \'c4ca4238a0b923820dcc509a6f75849b\', NULL, NULL)', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('INSERT INTO `user` (`username`, `nama_lengkap`, `email`, `password`, `level`, `foto`) VALUES (\'test\', NULL, \'test@gmail.com\', \'c4ca4238a0b923820dcc509a6f75849b\', NULL, NULL)')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('INSERT INTO `user` (`username`, `nama_lengkap`, `email`, `password`, `level`, `foto`) VALUES (\'test\', NULL, \'test@gmail.com\', \'c4ca4238a0b923820dcc509a6f75849b\', NULL, NULL)')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(2345): CodeIgniter\Database\BaseConnection->query('INSERT INTO `user` (`username`, `nama_lengkap`, `email`, `password`, `level`, `foto`) VALUES (:username:, :nama_lengkap:, :email:, :password:, :level:, :foto:)', [...], false)
+ 5 SYSTEMPATH\Model.php(394): CodeIgniter\Database\BaseBuilder->insert()
+ 6 SYSTEMPATH\BaseModel.php(838): CodeIgniter\Model->doInsert([...])
+ 7 SYSTEMPATH\Model.php(797): CodeIgniter\BaseModel->insert([...], true)
+ 8 APPPATH\Controllers\User.php(36): CodeIgniter\Model->insert([...])
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\User->input()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\User))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 02:02:50 --> Error: Class "App\Models\TransaksiModel" not found
+[Method: GET, Route: transaksi/export/pdf]
+in APPPATH\Controllers\Transaksi.php on line 234.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->exportPdf()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+ERROR - 2026-02-26 02:03:14 --> mysqli_sql_exception: Table 'parkirukk.area' doesn't exist in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `parkir`...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `parkir`...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `parkir`...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `parkir`...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\Transaksi.php(253): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\Transaksi->exportPdf()
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#14 {main}
+CRITICAL - 2026-02-26 02:03:14 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'parkirukk.area' doesn't exist
+[Method: GET, Route: transaksi/export/pdf]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `parkir`.*, `area`.`nama_area`, `users`.`nama` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `area` ON `area`.`id_area` = `parkir`.`id_area`
+LEFT JOIN `users` ON `users`.`id_user` = `parkir`.`id_petugas`', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Transaksi.php(253): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->exportPdf()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 02:03:14 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'parkirukk.area' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `parkir`.*, `area`.`nama_area`, `users`.`nama` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `area` ON `area`.`id_area` = `parkir`.`id_area`
+LEFT JOIN `users` ON `users`.`id_user` = `parkir`.`id_petugas`')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `parkir`.*, `area`.`nama_area`, `users`.`nama` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `area` ON `area`.`id_area` = `parkir`.`id_area`
+LEFT JOIN `users` ON `users`.`id_user` = `parkir`.`id_petugas`')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `parkir`.*, `area`.`nama_area`, `users`.`nama` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `area` ON `area`.`id_area` = `parkir`.`id_area`
+LEFT JOIN `users` ON `users`.`id_user` = `parkir`.`id_petugas`', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Transaksi.php(253): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->exportPdf()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 02:03:14 --> [Caused by] mysqli_sql_exception: Table 'parkirukk.area' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `parkir`.*, `area`.`nama_area`, `users`.`nama` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `area` ON `area`.`id_area` = `parkir`.`id_area`
+LEFT JOIN `users` ON `users`.`id_user` = `parkir`.`id_petugas`', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `parkir`.*, `area`.`nama_area`, `users`.`nama` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `area` ON `area`.`id_area` = `parkir`.`id_area`
+LEFT JOIN `users` ON `users`.`id_user` = `parkir`.`id_petugas`')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `parkir`.*, `area`.`nama_area`, `users`.`nama` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `area` ON `area`.`id_area` = `parkir`.`id_area`
+LEFT JOIN `users` ON `users`.`id_user` = `parkir`.`id_petugas`')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `parkir`.*, `area`.`nama_area`, `users`.`nama` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `area` ON `area`.`id_area` = `parkir`.`id_area`
+LEFT JOIN `users` ON `users`.`id_user` = `parkir`.`id_petugas`', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Transaksi.php(253): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->exportPdf()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+ERROR - 2026-02-26 02:04:41 --> mysqli_sql_exception: Unknown column 'transaksi.id_area' in 'on clause' in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tb_tran...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_tran...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_tran...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_tran...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\Transaksi.php(252): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\Transaksi->exportPdf()
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#14 {main}
+CRITICAL - 2026-02-26 02:04:41 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'transaksi.id_area' in 'on clause'
+[Method: GET, Route: transaksi/export/pdf]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_transaksi`.*, `tb_area_parkir`.`nama_area`
+FROM `tb_transaksi`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `transaksi`.`id_area`
+WHERE DATE(waktu_masuk) >= :DATE(waktu_masuk):
+AND DATE(waktu_masuk) <= :DATE(waktu_masuk).1:', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Transaksi.php(252): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->exportPdf()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 02:04:41 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'transaksi.id_area' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_transaksi`.*, `tb_area_parkir`.`nama_area`
+FROM `tb_transaksi`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `transaksi`.`id_area`
+WHERE DATE(waktu_masuk) >= \'2026-02-01\'
+AND DATE(waktu_masuk) <= \'2026-02-26\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_transaksi`.*, `tb_area_parkir`.`nama_area`
+FROM `tb_transaksi`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `transaksi`.`id_area`
+WHERE DATE(waktu_masuk) >= \'2026-02-01\'
+AND DATE(waktu_masuk) <= \'2026-02-26\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_transaksi`.*, `tb_area_parkir`.`nama_area`
+FROM `tb_transaksi`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `transaksi`.`id_area`
+WHERE DATE(waktu_masuk) >= :DATE(waktu_masuk):
+AND DATE(waktu_masuk) <= :DATE(waktu_masuk).1:', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Transaksi.php(252): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->exportPdf()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 02:04:41 --> [Caused by] mysqli_sql_exception: Unknown column 'transaksi.id_area' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tb_transaksi`.*, `tb_area_parkir`.`nama_area`
+FROM `tb_transaksi`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `transaksi`.`id_area`
+WHERE DATE(waktu_masuk) >= \'2026-02-01\'
+AND DATE(waktu_masuk) <= \'2026-02-26\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_transaksi`.*, `tb_area_parkir`.`nama_area`
+FROM `tb_transaksi`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `transaksi`.`id_area`
+WHERE DATE(waktu_masuk) >= \'2026-02-01\'
+AND DATE(waktu_masuk) <= \'2026-02-26\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_transaksi`.*, `tb_area_parkir`.`nama_area`
+FROM `tb_transaksi`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `transaksi`.`id_area`
+WHERE DATE(waktu_masuk) >= \'2026-02-01\'
+AND DATE(waktu_masuk) <= \'2026-02-26\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_transaksi`.*, `tb_area_parkir`.`nama_area`
+FROM `tb_transaksi`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `transaksi`.`id_area`
+WHERE DATE(waktu_masuk) >= :DATE(waktu_masuk):
+AND DATE(waktu_masuk) <= :DATE(waktu_masuk).1:', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Transaksi.php(252): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->exportPdf()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+ERROR - 2026-02-26 02:04:49 --> mysqli_sql_exception: Unknown column 'transaksi.id_area' in 'on clause' in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tb_tran...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_tran...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_tran...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_tran...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\Transaksi.php(252): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\Transaksi->exportPdf()
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#14 {main}
+CRITICAL - 2026-02-26 02:04:49 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'transaksi.id_area' in 'on clause'
+[Method: GET, Route: transaksi/export/pdf]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_transaksi`.*, `tb_area_parkir`.`nama_area`
+FROM `tb_transaksi`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `transaksi`.`id_area`
+WHERE DATE(waktu_masuk) >= :DATE(waktu_masuk):
+AND DATE(waktu_masuk) <= :DATE(waktu_masuk).1:', [...], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Controllers\Transaksi.php(252): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->exportPdf()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 02:04:49 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'transaksi.id_area' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_transaksi`.*, `tb_area_parkir`.`nama_area`
+FROM `tb_transaksi`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `transaksi`.`id_area`
+WHERE DATE(waktu_masuk) >= \'2026-02-01\'
+AND DATE(waktu_masuk) <= \'2026-02-26\'')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_transaksi`.*, `tb_area_parkir`.`nama_area`
+FROM `tb_transaksi`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `transaksi`.`id_area`
+WHERE DATE(waktu_masuk) >= \'2026-02-01\'
+AND DATE(waktu_masuk) <= \'2026-02-26\'')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_transaksi`.*, `tb_area_parkir`.`nama_area`
+FROM `tb_transaksi`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `transaksi`.`id_area`
+WHERE DATE(waktu_masuk) >= :DATE(waktu_masuk):
+AND DATE(waktu_masuk) <= :DATE(waktu_masuk).1:', [...], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Controllers\Transaksi.php(252): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->exportPdf()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 02:04:49 --> [Caused by] mysqli_sql_exception: Unknown column 'transaksi.id_area' in 'on clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tb_transaksi`.*, `tb_area_parkir`.`nama_area`
+FROM `tb_transaksi`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `transaksi`.`id_area`
+WHERE DATE(waktu_masuk) >= \'2026-02-01\'
+AND DATE(waktu_masuk) <= \'2026-02-26\'', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_transaksi`.*, `tb_area_parkir`.`nama_area`
+FROM `tb_transaksi`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `transaksi`.`id_area`
+WHERE DATE(waktu_masuk) >= \'2026-02-01\'
+AND DATE(waktu_masuk) <= \'2026-02-26\'')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_transaksi`.*, `tb_area_parkir`.`nama_area`
+FROM `tb_transaksi`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `transaksi`.`id_area`
+WHERE DATE(waktu_masuk) >= \'2026-02-01\'
+AND DATE(waktu_masuk) <= \'2026-02-26\'')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_transaksi`.*, `tb_area_parkir`.`nama_area`
+FROM `tb_transaksi`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `transaksi`.`id_area`
+WHERE DATE(waktu_masuk) >= :DATE(waktu_masuk):
+AND DATE(waktu_masuk) <= :DATE(waktu_masuk).1:', [...], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Controllers\Transaksi.php(252): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->exportPdf()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 02:04:58 --> ErrorException: Undefined array key "plat_nomor"
+[Method: GET, Route: transaksi/export/pdf]
+in APPPATH\Views\laporan_pdf.php on line 36.
+ 1 APPPATH\Views\laporan_pdf.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "plat_nomor"', 'C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Views\\laporan_pdf.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Views\\laporan_pdf.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('laporan_pdf', [], true)
+ 5 APPPATH\Controllers\Transaksi.php(255): view('laporan_pdf', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->exportPdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 02:05:12 --> ErrorException: Undefined array key "plat_nomor"
+[Method: GET, Route: transaksi/export/pdf]
+in APPPATH\Views\laporan_pdf.php on line 36.
+ 1 APPPATH\Views\laporan_pdf.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "plat_nomor"', 'C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Views\\laporan_pdf.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Views\\laporan_pdf.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('laporan_pdf', [], true)
+ 5 APPPATH\Controllers\Transaksi.php(255): view('laporan_pdf', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->exportPdf()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 02:06:59 --> Error: Call to a member function where() on array
+[Method: GET, Route: transaksi/export/pdf]
+in APPPATH\Controllers\Transaksi.php on line 237.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->exportPdf()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 02:20:39 --> ErrorException: Undefined array key 90
+[Method: GET, Route: seedData/run]
+in APPPATH\Controllers\SeedData.php on line 154.
+ 1 APPPATH\Controllers\SeedData.php(154): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key 90', 'C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Controllers\\SeedData.php', 154)
+ 2 APPPATH\Controllers\SeedData.php(48): App\Controllers\SeedData->seedAreaParkir()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SeedData->run()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeedData))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 02:20:56 --> ErrorException: Undefined array key 90
+[Method: GET, Route: seedData/run]
+in APPPATH\Controllers\SeedData.php on line 154.
+ 1 APPPATH\Controllers\SeedData.php(154): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key 90', 'C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Controllers\\SeedData.php', 154)
+ 2 APPPATH\Controllers\SeedData.php(48): App\Controllers\SeedData->seedAreaParkir()
+ 3 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\SeedData->run()
+ 4 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\SeedData))
+ 5 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 6 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 7 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 8 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 9 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 02:39:33 --> ErrorException: Undefined array key "plat_nomor"
+[Method: GET, Route: transaksi]
+in APPPATH\Views\transaksi_index.php on line 96.
+ 1 APPPATH\Views\transaksi_index.php(96): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "plat_nomor"', 'C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Views\\transaksi_index.php', 96)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Views\\transaksi_index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('transaksi_index', [], true)
+ 5 APPPATH\Controllers\Transaksi.php(51): view('transaksi_index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+ERROR - 2026-02-26 02:40:02 --> mysqli_sql_exception: Table 'parkirukk.parkir' doesn't exist in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `parkir`...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `parkir`...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `parkir`...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `parkir`...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Models\M_transaksi.php(59): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\Transaksi.php(41): App\Models\M_transaksi->getTransaksiByStatus2('Masuk')
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#13 {main}
+CRITICAL - 2026-02-26 02:40:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'parkirukk.parkir' doesn't exist
+[Method: GET, Route: transaksi]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `parkir`.*, `kendaraan`.`jenis_kendaraan`, `kendaraan`.`pemilik`, `area`.`nama_area`, `petugas`.`nama_petugas`
+FROM `parkir`
+JOIN `kendaraan` ON `kendaraan`.`id_kendaraan` = `parkir`.`id_kendaraan`
+JOIN `area` ON `area`.`id_area` = `parkir`.`id_area`
+LEFT JOIN `petugas` ON `petugas`.`id_petugas` = `parkir`.`id_petugas`
+WHERE `parkir`.`status` = :parkir.status:
+ORDER BY `parkir`.`id_parkir` DESC', [...], false)
+ 2 APPPATH\Models\M_transaksi.php(59): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Controllers\Transaksi.php(41): App\Models\M_transaksi->getTransaksiByStatus2('Masuk')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 02:40:02 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'parkirukk.parkir' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `parkir`.*, `kendaraan`.`jenis_kendaraan`, `kendaraan`.`pemilik`, `area`.`nama_area`, `petugas`.`nama_petugas`
+FROM `parkir`
+JOIN `kendaraan` ON `kendaraan`.`id_kendaraan` = `parkir`.`id_kendaraan`
+JOIN `area` ON `area`.`id_area` = `parkir`.`id_area`
+LEFT JOIN `petugas` ON `petugas`.`id_petugas` = `parkir`.`id_petugas`
+WHERE `parkir`.`status` = \'masuk\'
+ORDER BY `parkir`.`id_parkir` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `parkir`.*, `kendaraan`.`jenis_kendaraan`, `kendaraan`.`pemilik`, `area`.`nama_area`, `petugas`.`nama_petugas`
+FROM `parkir`
+JOIN `kendaraan` ON `kendaraan`.`id_kendaraan` = `parkir`.`id_kendaraan`
+JOIN `area` ON `area`.`id_area` = `parkir`.`id_area`
+LEFT JOIN `petugas` ON `petugas`.`id_petugas` = `parkir`.`id_petugas`
+WHERE `parkir`.`status` = \'masuk\'
+ORDER BY `parkir`.`id_parkir` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `parkir`.*, `kendaraan`.`jenis_kendaraan`, `kendaraan`.`pemilik`, `area`.`nama_area`, `petugas`.`nama_petugas`
+FROM `parkir`
+JOIN `kendaraan` ON `kendaraan`.`id_kendaraan` = `parkir`.`id_kendaraan`
+JOIN `area` ON `area`.`id_area` = `parkir`.`id_area`
+LEFT JOIN `petugas` ON `petugas`.`id_petugas` = `parkir`.`id_petugas`
+WHERE `parkir`.`status` = :parkir.status:
+ORDER BY `parkir`.`id_parkir` DESC', [...], false)
+ 4 APPPATH\Models\M_transaksi.php(59): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Controllers\Transaksi.php(41): App\Models\M_transaksi->getTransaksiByStatus2('Masuk')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 02:40:02 --> [Caused by] mysqli_sql_exception: Table 'parkirukk.parkir' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `parkir`.*, `kendaraan`.`jenis_kendaraan`, `kendaraan`.`pemilik`, `area`.`nama_area`, `petugas`.`nama_petugas`
+FROM `parkir`
+JOIN `kendaraan` ON `kendaraan`.`id_kendaraan` = `parkir`.`id_kendaraan`
+JOIN `area` ON `area`.`id_area` = `parkir`.`id_area`
+LEFT JOIN `petugas` ON `petugas`.`id_petugas` = `parkir`.`id_petugas`
+WHERE `parkir`.`status` = \'masuk\'
+ORDER BY `parkir`.`id_parkir` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `parkir`.*, `kendaraan`.`jenis_kendaraan`, `kendaraan`.`pemilik`, `area`.`nama_area`, `petugas`.`nama_petugas`
+FROM `parkir`
+JOIN `kendaraan` ON `kendaraan`.`id_kendaraan` = `parkir`.`id_kendaraan`
+JOIN `area` ON `area`.`id_area` = `parkir`.`id_area`
+LEFT JOIN `petugas` ON `petugas`.`id_petugas` = `parkir`.`id_petugas`
+WHERE `parkir`.`status` = \'masuk\'
+ORDER BY `parkir`.`id_parkir` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `parkir`.*, `kendaraan`.`jenis_kendaraan`, `kendaraan`.`pemilik`, `area`.`nama_area`, `petugas`.`nama_petugas`
+FROM `parkir`
+JOIN `kendaraan` ON `kendaraan`.`id_kendaraan` = `parkir`.`id_kendaraan`
+JOIN `area` ON `area`.`id_area` = `parkir`.`id_area`
+LEFT JOIN `petugas` ON `petugas`.`id_petugas` = `parkir`.`id_petugas`
+WHERE `parkir`.`status` = \'masuk\'
+ORDER BY `parkir`.`id_parkir` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `parkir`.*, `kendaraan`.`jenis_kendaraan`, `kendaraan`.`pemilik`, `area`.`nama_area`, `petugas`.`nama_petugas`
+FROM `parkir`
+JOIN `kendaraan` ON `kendaraan`.`id_kendaraan` = `parkir`.`id_kendaraan`
+JOIN `area` ON `area`.`id_area` = `parkir`.`id_area`
+LEFT JOIN `petugas` ON `petugas`.`id_petugas` = `parkir`.`id_petugas`
+WHERE `parkir`.`status` = :parkir.status:
+ORDER BY `parkir`.`id_parkir` DESC', [...], false)
+ 5 APPPATH\Models\M_transaksi.php(59): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Controllers\Transaksi.php(41): App\Models\M_transaksi->getTransaksiByStatus2('Masuk')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+ERROR - 2026-02-26 02:41:02 --> mysqli_sql_exception: Unknown column 'tb_transaksi.id_transaksi' in 'order clause' in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tb_tran...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_tran...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_tran...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_tran...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(925): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Models\M_transaksi.php(61): CodeIgniter\Model->__call('get', Array)
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\Transaksi.php(41): App\Models\M_transaksi->getTransaksiByStatus2('Masuk')
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#14 {main}
+CRITICAL - 2026-02-26 02:41:02 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tb_transaksi.id_transaksi' in 'order clause'
+[Method: GET, Route: transaksi]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+WHERE `tb_transaksi`.`status` = :tb_transaksi.status:
+ORDER BY `tb_transaksi`.`id_transaksi` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(925): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\M_transaksi.php(61): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Transaksi.php(41): App\Models\M_transaksi->getTransaksiByStatus2('Masuk')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 02:41:02 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tb_transaksi.id_transaksi' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+WHERE `tb_transaksi`.`status` = \'masuk\'
+ORDER BY `tb_transaksi`.`id_transaksi` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+WHERE `tb_transaksi`.`status` = \'masuk\'
+ORDER BY `tb_transaksi`.`id_transaksi` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+WHERE `tb_transaksi`.`status` = :tb_transaksi.status:
+ORDER BY `tb_transaksi`.`id_transaksi` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(925): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Models\M_transaksi.php(61): CodeIgniter\Model->__call('get', [])
+ 6 APPPATH\Controllers\Transaksi.php(41): App\Models\M_transaksi->getTransaksiByStatus2('Masuk')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 02:41:02 --> [Caused by] mysqli_sql_exception: Unknown column 'tb_transaksi.id_transaksi' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+WHERE `tb_transaksi`.`status` = \'masuk\'
+ORDER BY `tb_transaksi`.`id_transaksi` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+WHERE `tb_transaksi`.`status` = \'masuk\'
+ORDER BY `tb_transaksi`.`id_transaksi` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+WHERE `tb_transaksi`.`status` = \'masuk\'
+ORDER BY `tb_transaksi`.`id_transaksi` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+WHERE `tb_transaksi`.`status` = :tb_transaksi.status:
+ORDER BY `tb_transaksi`.`id_transaksi` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(925): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Models\M_transaksi.php(61): CodeIgniter\Model->__call('get', [])
+ 7 APPPATH\Controllers\Transaksi.php(41): App\Models\M_transaksi->getTransaksiByStatus2('Masuk')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+ERROR - 2026-02-26 02:41:06 --> mysqli_sql_exception: Unknown column 'tb_transaksi.id_transaksi' in 'order clause' in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tb_tran...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_tran...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_tran...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_tran...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(925): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Models\M_transaksi.php(61): CodeIgniter\Model->__call('get', Array)
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\Transaksi.php(41): App\Models\M_transaksi->getTransaksiByStatus2('Masuk')
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#13 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#14 {main}
+CRITICAL - 2026-02-26 02:41:06 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tb_transaksi.id_transaksi' in 'order clause'
+[Method: GET, Route: transaksi]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+WHERE `tb_transaksi`.`status` = :tb_transaksi.status:
+ORDER BY `tb_transaksi`.`id_transaksi` DESC', [...], false)
+ 2 SYSTEMPATH\Model.php(925): CodeIgniter\Database\BaseBuilder->get()
+ 3 APPPATH\Models\M_transaksi.php(61): CodeIgniter\Model->__call('get', [])
+ 4 APPPATH\Controllers\Transaksi.php(41): App\Models\M_transaksi->getTransaksiByStatus2('Masuk')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 02:41:06 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tb_transaksi.id_transaksi' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+WHERE `tb_transaksi`.`status` = \'masuk\'
+ORDER BY `tb_transaksi`.`id_transaksi` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+WHERE `tb_transaksi`.`status` = \'masuk\'
+ORDER BY `tb_transaksi`.`id_transaksi` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+WHERE `tb_transaksi`.`status` = :tb_transaksi.status:
+ORDER BY `tb_transaksi`.`id_transaksi` DESC', [...], false)
+ 4 SYSTEMPATH\Model.php(925): CodeIgniter\Database\BaseBuilder->get()
+ 5 APPPATH\Models\M_transaksi.php(61): CodeIgniter\Model->__call('get', [])
+ 6 APPPATH\Controllers\Transaksi.php(41): App\Models\M_transaksi->getTransaksiByStatus2('Masuk')
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 02:41:06 --> [Caused by] mysqli_sql_exception: Unknown column 'tb_transaksi.id_transaksi' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+WHERE `tb_transaksi`.`status` = \'masuk\'
+ORDER BY `tb_transaksi`.`id_transaksi` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+WHERE `tb_transaksi`.`status` = \'masuk\'
+ORDER BY `tb_transaksi`.`id_transaksi` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+WHERE `tb_transaksi`.`status` = \'masuk\'
+ORDER BY `tb_transaksi`.`id_transaksi` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+WHERE `tb_transaksi`.`status` = :tb_transaksi.status:
+ORDER BY `tb_transaksi`.`id_transaksi` DESC', [...], false)
+ 5 SYSTEMPATH\Model.php(925): CodeIgniter\Database\BaseBuilder->get()
+ 6 APPPATH\Models\M_transaksi.php(61): CodeIgniter\Model->__call('get', [])
+ 7 APPPATH\Controllers\Transaksi.php(41): App\Models\M_transaksi->getTransaksiByStatus2('Masuk')
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+ERROR - 2026-02-26 04:52:30 --> mysqli_sql_exception: Unknown column 'tb_transaksi.id_transaksi' in 'order clause' in C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tb_tran...', 0)
+#1 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_tran...')
+#2 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_tran...')
+#3 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_tran...', Array, false)
+#4 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+#6 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Models\M_transaksi.php(32): CodeIgniter\BaseModel->findAll()
+#7 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\app\Controllers\Transaksi.php(53): App\Models\M_transaksi->getTransaksiWithRelations()
+#8 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+#9 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+#10 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(NULL, Object(Config\Cache), false)
+#11 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#12 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+#13 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\public\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+#14 C:\Users\user\Music\CodeIgniter 4.6.1\UKKPARKIR\system\rewrite.php(44): require_once('C:\\Users\\user\\M...')
+#15 {main}
+CRITICAL - 2026-02-26 04:52:30 --> CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tb_transaksi.id_transaksi' in 'order clause'
+[Method: GET, Route: transaksi]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+ORDER BY `tb_transaksi`.`id_transaksi` DESC', [], false)
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 4 APPPATH\Models\M_transaksi.php(32): CodeIgniter\BaseModel->findAll()
+ 5 APPPATH\Controllers\Transaksi.php(53): App\Models\M_transaksi->getTransaksiWithRelations()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 04:52:30 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Unknown column 'tb_transaksi.id_transaksi' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+ORDER BY `tb_transaksi`.`id_transaksi` DESC')
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+ORDER BY `tb_transaksi`.`id_transaksi` DESC')
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+ORDER BY `tb_transaksi`.`id_transaksi` DESC', [], false)
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 6 APPPATH\Models\M_transaksi.php(32): CodeIgniter\BaseModel->findAll()
+ 7 APPPATH\Controllers\Transaksi.php(53): App\Models\M_transaksi->getTransaksiWithRelations()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 04:52:30 --> [Caused by] mysqli_sql_exception: Unknown column 'tb_transaksi.id_transaksi' in 'order clause'
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+ORDER BY `tb_transaksi`.`id_transaksi` DESC', 0)
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+ORDER BY `tb_transaksi`.`id_transaksi` DESC')
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+ORDER BY `tb_transaksi`.`id_transaksi` DESC')
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query('SELECT `tb_transaksi`.*, `tb_kendaraan`.`plat_nomor`, `tb_kendaraan`.`jenis_kendaraan`, `tb_kendaraan`.`pemilik`, `tb_tarif`.`tarif_per_jam`, `tb_area_parkir`.`nama_area`, `user`.`nama_lengkap` as `nama_petugas`
+FROM `tb_transaksi`
+LEFT JOIN `tb_kendaraan` ON `tb_kendaraan`.`id_kendaraan` = `tb_transaksi`.`id_kendaraan`
+LEFT JOIN `tb_tarif` ON `tb_tarif`.`id_tarif` = `tb_transaksi`.`id_tarif`
+LEFT JOIN `tb_area_parkir` ON `tb_area_parkir`.`id_area` = `tb_transaksi`.`id_area`
+LEFT JOIN `user` ON `user`.`id_user` = `tb_transaksi`.`id_user`
+ORDER BY `tb_transaksi`.`id_transaksi` DESC', [], false)
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll(0, 0)
+ 7 APPPATH\Models\M_transaksi.php(32): CodeIgniter\BaseModel->findAll()
+ 8 APPPATH\Controllers\Transaksi.php(53): App\Models\M_transaksi->getTransaksiWithRelations()
+ 9 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+10 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+11 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+12 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+13 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+14 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+15 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 04:53:09 --> ParseError: syntax error, unexpected token "->"
+[Method: GET, Route: transaksi]
+in APPPATH\Models\M_transaksi.php on line 59.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Models\\M_transaksi.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\M_transaksi')
+ 3 APPPATH\Controllers\Transaksi.php(24): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\M_transaksi')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Transaksi->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 04:53:18 --> ParseError: syntax error, unexpected token "public"
+[Method: GET, Route: transaksi]
+in APPPATH\Models\M_transaksi.php on line 61.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Models\\M_transaksi.php')
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace('App\\Models\\M_transaksi')
+ 3 APPPATH\Controllers\Transaksi.php(24): CodeIgniter\Autoloader\Autoloader->loadClass('App\\Models\\M_transaksi')
+ 4 SYSTEMPATH\CodeIgniter.php(903): App\Controllers\Transaksi->__construct()
+ 5 SYSTEMPATH\CodeIgniter.php(498): CodeIgniter\CodeIgniter->createController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')
+CRITICAL - 2026-02-26 04:55:19 --> ErrorException: Undefined variable $i
+[Method: GET, Route: transaksi]
+in APPPATH\Views\transaksi_index.php on line 95.
+ 1 APPPATH\Views\transaksi_index.php(95): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $i', 'C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Views\\transaksi_index.php', 95)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\app\\Views\\transaksi_index.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1199): CodeIgniter\View\View->render('transaksi_index', [], true)
+ 5 APPPATH\Controllers\Transaksi.php(60): view('transaksi_index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Transaksi->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Transaksi))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\CodeIgniter 4.6.1\\UKKPARKIR\\public\\index.php')

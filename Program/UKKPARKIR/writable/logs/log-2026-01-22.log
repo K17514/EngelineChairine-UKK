@@ -1,0 +1,26 @@
+CRITICAL - 2026-01-22 02:00:23 --> TypeError: CodeIgniter\Database\BaseBuilder::get(): Argument #1 ($limit) must be of type ?int, string given, called in C:\Users\user\Music\Engeline Chairine UKK\PENGADUAN-UKK6\system\Model.php on line 925
+[Method: GET, Route: log-activity]
+in SYSTEMPATH\Database\BaseBuilder.php on line 1636.
+ 1 SYSTEMPATH\Model.php(925): CodeIgniter\Database\BaseBuilder->get('10', 0)
+ 2 APPPATH\Helpers\LogHelper.php(98): CodeIgniter\Model->__call('get', [...])
+ 3 APPPATH\Controllers\LogActivity.php(19): App\Helpers\LogHelper::getAllActivities('1', '10')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LogActivity->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LogActivity))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')
+CRITICAL - 2026-01-22 02:00:37 --> TypeError: CodeIgniter\Database\BaseBuilder::get(): Argument #1 ($limit) must be of type ?int, string given, called in C:\Users\user\Music\Engeline Chairine UKK\PENGADUAN-UKK6\system\Model.php on line 925
+[Method: GET, Route: log-activity]
+in SYSTEMPATH\Database\BaseBuilder.php on line 1636.
+ 1 SYSTEMPATH\Model.php(925): CodeIgniter\Database\BaseBuilder->get('10', 0)
+ 2 APPPATH\Helpers\LogHelper.php(98): CodeIgniter\Model->__call('get', [...])
+ 3 APPPATH\Controllers\LogActivity.php(19): App\Helpers\LogHelper::getAllActivities('1', '10')
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\LogActivity->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\LogActivity))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\Music\\Engeline Chairine UKK\\PENGADUAN-UKK6\\public\\index.php')
